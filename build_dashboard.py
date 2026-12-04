@@ -110,4 +110,6 @@ $('issues').innerHTML=D.issues.length?table([['day_D','Day','l'],['status','Stat
 out = page.replace('__DATA__', json.dumps(data))
 with open(os.path.join(here, 'dashboard.html'), 'w', encoding='utf-8') as f:
     f.write(out)
-print('dashboard.html written:', len(data['days']), 'days,', len(data['issues']), 'issues')
+with open(os.path.join(here, 'index.html'), 'w', encoding='utf-8') as f:  # GitHub Pages entry page
+    f.write(out)
+print('dashboard.html + index.html written:', len(data['days']), 'days,', len(data['issues']), 'issues')
