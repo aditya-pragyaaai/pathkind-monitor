@@ -4,4 +4,4 @@ date_checked,day_D,report_time,received,processed,backlog,kb_imported,kb_process
 2026-12-05,2026-12-05,2026-12-05 22:12,1669,1667,2,1141,1141,0,0,1602,1637,,,OK,
 2026-12-06,2026-12-06,2026-12-06 22:11,1429,1423,6,1024,1024,0,0,1394,1602,,,OK,
 2026-12-07,2026-12-07,2026-12-07 22:26,1850,1841,9,1370,1370,0,0,1806,1775,,,OK,
-2026-12-08,2026-12-08,2026-12-08 22:17,1858,1203,655,854,854,0,0,,,,,CRITICAL,"backlog 655 (35% of received); dashboard unreachable - SSL cert expired 2026-12-08 10:08 GMT"
+2026-12-09,2026-12-08,2026-12-08 22:17,1858,1203,655,854,854,0,0,1137,1762,456,440,CRITICAL,"backlog 655 (35% of received); received minus dashboard 721; SSL cert issue resolved (dashboard loads 2026-12-09); today 10:34 report received 269 processed 5 (backlog 264) - calls so far normal"
