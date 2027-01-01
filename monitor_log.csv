@@ -46,3 +46,4 @@ date_checked,day_D,report_time,received,processed,backlog,kb_imported,kb_process
 2026-12-31,2026-12-31,2026-12-31 10:14,244,243,1,177,177,0,0,,,267,309.5,OK,
 2026-12-31,2026-12-31,2026-12-31 22:13,1477,1472,5,1055,1055,0,0,1389,1587.5,,,OK,
 2027-01-01,2027-01-01,2027-01-01 10:11,134,131,3,95,95,0,0,,,179,360,OK,"New Year holiday dip: calls 50% of median; files/KB normal"
+2027-01-01,2027-01-01,2027-01-01 22:12,1051,1047,4,735,735,0,0,1022,1507,,,OK,"New Year holiday dip: dashboard 68% of Friday baseline; files/KB normal"
